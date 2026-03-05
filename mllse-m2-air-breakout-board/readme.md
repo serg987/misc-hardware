@@ -3,7 +3,7 @@
 This project contains the design files and instructions for a breakout board that significantly expands the I/O 
 capabilities of the MLLSE M2 Air Mini PC, a compact and affordable x86 machine ideal for homelab projects.
 
-![Board Installed](./media/board_installed.jpg)
+![Board Installed](./media/board_installed_w_m2.jpg)
 
 ## Table of Contents
 
@@ -56,6 +56,8 @@ slot and repurposing connectors on the mainboard, it provides:
 With this board, the mini PC becomes a powerful and flexible platform. It can be used as a Network Video Recorder 
 (NVR) with a Google Coral TPU in the PCIe slot and two SATA drives for storage, or as a mini NAS with up to three 
 storage devices.
+
+This board has been tested in a 24/7 Frigate NVR environment for over two months. While this is not a definitive proof of long-term reliability, it has performed stably during this initial period.
 
 ---
 
@@ -178,6 +180,17 @@ The following components are required to fully assemble the breakout board. The 
 | 1        | Resistor, 100kΩ                               | 1206                                            | -                                                        |
 | 1        | Diode, 1N4148                                 | Optional, for 5V power supply protection.       | -                                                        |
 
+## 3D Printed Case
+
+A [custom lid design](./3d_printed_custom_lid/custom_lid.scad) is provided in this repository. It is an OpenSCAD file designed with [YAPP_Box v3.3.8](https://github.com/mrWheel/YAPP_Box) or newer.
+
+- **Material:** PETG (recommended)
+- **Settings:** Printed with supports for the standoffs. No other special settings required.
+- **Note on Height:** The [STL file](./3d_printed_custom_lid/custom_lid.stl) is included, but the height may need to be adjusted. The current design is slightly taller to accommodate a heatsink on a Hailo-8 chip.
+
+![3D Printed Lid](./media/3d_printed_lid.jpg)
+
+![Lid Installed](./media/lid_installed.jpg)
 
 ## Known Issues
 
