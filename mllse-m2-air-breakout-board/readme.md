@@ -20,6 +20,7 @@ capabilities of the MLLSE M2 Air Mini PC, a compact and affordable x86 machine i
   - [Step 2: Preparing the PCIe Interface](#step-2-preparing-the-pcie-interface)
   - [Step 3: Preparing the Secondary SATA Interface](#step-3-preparing-the-secondary-sata-interface)
 - [Bill of Materials (BOM)](#bill-of-materials-bom)
+- [3D Printed Case](#3d-printed-case)
 - [Known Issues](#known-issues)
 
 ## Motivation
