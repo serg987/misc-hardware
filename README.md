@@ -9,8 +9,13 @@ Collection of small hardware projects and KiCad designs developed as experimenta
 one M.2 Key-M PCIe x1 slot, includes KiCad project, BOM, gerbers, and step-by-step modification instructions.
 
 - [radxa_a5e_m2_to_rasp_pcie](./radxa_a5e_m2_to_rasp_pcie/)
-  - M.2 Key-M to Raspberry Pi PCIe adapter for the Radxa A5E SBC. Allows using Raspberry Pi PCIe HATs via a 
-Raspberry Pi PCIe FPC cable.
+  - M.2 Key-M to Raspberry Pi PCIe adapter for the Radxa A5E SBC. Allows using Raspberry Pi PCIe HATs via a
+  Raspberry Pi PCIe FPC cable.
+
+- [gl_inet_gl_mt300n_v2_flash_expansion](./gl_inet_gl_mt300n_v2_flash_expansion/)
+  - Guide and patch for upgrading the SPI NOR flash in the GL.iNet GL-MT300N-V2 from 16 MB to 32 MB or 64 MB.
+  Covers full flash backup, OpenWrt custom image compilation with a DTS/Makefile patch, flash image assembly,
+  programming with a CH341A programmer via flashrom, and physical IC replacement.
 
 ## How to use
 
