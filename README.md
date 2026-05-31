@@ -17,6 +17,10 @@ one M.2 Key-M PCIe x1 slot, includes KiCad project, BOM, gerbers, and step-by-st
   Covers full flash backup, OpenWrt custom image compilation with a DTS/Makefile patch, flash image assembly,
   programming with a CH341A programmer via flashrom, and physical IC replacement.
 
+- [radxa_3a_m2_to_mpcie_router](./radxa_3a_m2_to_mpcie_router/)
+  - M.2 Key-M to Mini PCIe breakout board for the Radxa Rock 3A SBC, designed to enable use of AP-grade Mini PCIe
+  Wi-Fi cards. Includes KiCad project, OpenSCAD enclosure files, and a full OpenWRT flashing and setup guide.
+
 ## How to use
 
 Each project contains its own `readme.md` with detailed information, KiCad project files, and media. 
