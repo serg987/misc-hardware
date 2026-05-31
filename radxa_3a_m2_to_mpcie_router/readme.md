@@ -57,6 +57,13 @@ For this build, an Intel 8265 on the Key E slot and an MT7612E Mini PCIe card wi
 
 ![PCB Top](media/top_pcb.JPG)
 
+### PCB Manufacturing
+The KiCad project and Gerber files can be found in the `/kicad_project` directory. The board **must be manufactured
+at 0.8 mm thickness** — this is required for correct mechanical fit within the enclosure and proper clearance with
+the host board. Standard 1.6 mm boards will not fit.
+You can order the board directly from PCBWay using this
+[shared project link](https://www.pcbway.com/project/shareproject/Radxa_Rock_3A_M_2_to_Mini_PCIe_Breakout_Board_7f4a87e9.html).
+
 ---
 
 ## 3D Enclosure
