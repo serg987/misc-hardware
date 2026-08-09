@@ -21,6 +21,11 @@ one M.2 Key-M PCIe x1 slot, includes KiCad project, BOM, gerbers, and step-by-st
   - M.2 Key-M to Mini PCIe breakout board for the Radxa Rock 3A SBC, designed to enable use of AP-grade Mini PCIe
   Wi-Fi cards. Includes KiCad project, OpenSCAD enclosure files, and a full OpenWRT flashing and setup guide.
 
+- [rpi_cm_cluster](./rpi_cm_cluster/)
+  - Unfinished 4-node Raspberry Pi Compute Module cluster (1 control + 3 compute nodes) across two linked PCBs,
+  with capacitive-coupled Gb Ethernet switching. Abandoned due to CM pricing; kept as a reference base for other
+  projects.
+
 ## How to use
 
 Each project contains its own `readme.md` with detailed information, KiCad project files, and media. 
