@@ -18,3 +18,8 @@
 *.tmp
 *.log
 *~
+
+# KiCad lock and autosave files
+*.lck
+_autosave-*
+\#auto_saved_files#

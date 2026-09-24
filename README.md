@@ -26,6 +26,11 @@ one M.2 Key-M PCIe x1 slot, includes KiCad project, BOM, gerbers, and step-by-st
   with capacitive-coupled Gb Ethernet switching. Abandoned due to CM pricing; kept as a reference base for other
   projects.
 
+- [rpi_cm_router](./rpi_cm_router/)
+  - PoE-powered Raspberry Pi CM5 carrier board with a straddle-mount PCIe connector for an enterprise NIC (e.g. 4-port
+  HP NC365T / Intel 82580), turning it into an open-source OpenWRT wired router. Includes KiCad project, OpenSCAD
+  enclosure and connector soldering stencil, and a full OpenWRT setup guide from the first power-on.
+
 ## How to use
 
 Each project contains its own `readme.md` with detailed information, KiCad project files, and media. 
